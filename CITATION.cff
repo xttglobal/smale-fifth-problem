@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "A fully explicit solution to Smale's fifth problem: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/smale-fifth-problem"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-16
+keywords:
+  - "Smale's fifth problem"
+  - "Diophantine equations"
+  - "integer points on curves"
+  - "effective Siegel theorem"
+  - "binary quadratic forms"
+  - "Lean 4"
