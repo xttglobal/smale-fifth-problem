@@ -17,3 +17,14 @@ keywords:
   - "effective Siegel theorem"
   - "binary quadratic forms"
   - "Lean 4"
+preferred-citation:
+  type: unpublished
+  title: "A fully explicit solution to Smale's fifth problem"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.25278146"
+  url: "https://doi.org/10.5281/zenodo.25278146"
+  year: 2026
